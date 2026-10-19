@@ -1,8 +1,6 @@
 # hey, I'm youknowchatta
 
-I write software for Linux, mostly small tools I wanted to exist. Arch and Hyprland on the desktop, Star Citizen when I'm not at the keyboard.
-
-Anything I finish ends up on **[youknowchatta.com](https://youknowchatta.com)**, which is a desktop you can walk around in a browser tab. There's a plain readable version at [youknowchatta.com/plain](https://youknowchatta.com/plain) if that's not your thing.
+I write software for Linux, mostly small tools I wanted to exist. Arch and Hyprland on the desktop.
 
 ## find me
 
